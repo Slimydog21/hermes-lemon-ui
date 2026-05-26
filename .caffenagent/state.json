@@ -1,0 +1,16 @@
+{
+  "spec_dir": "/Users/slimydog/specs/hermes-lemon/htmlspec-01-lemon-design-system",
+  "target_branch": "main",
+  "started": "2026-05-26T00:00:00Z",
+  "sprints": {
+    "SPR-01": {
+      "status": "in-progress",
+      "rounds": 0,
+      "worktree": null,
+      "branch": null,
+      "merge_sha": null,
+      "gate_results": {},
+      "defects": []
+    }
+  }
+}

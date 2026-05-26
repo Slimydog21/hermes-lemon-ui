@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Hermes Lemon • HTMLSpec 01 Index</title>
+<style>
+:root {
+  --color-primary: #1d4aff; --color-accent: #f9bd2b; --color-black: #151515;
+  --color-bg: #fafaf7; --color-bg-card: #ffffff; --color-muted: #6b6b6b;
+  --radius: 6px; --border: 2px solid var(--color-black); --shadow-card: 4px 4px 0 0 var(--color-black);
+}
+body { margin:0; font-family: -apple-system, BlinkMacSystemFont, "Inter", sans-serif; background: var(--color-bg); color: #2c2c2c; }
+.page { max-width: 1100px; margin: 0 auto; padding: 48px 28px; }
+h1 { font-size: 42px; font-weight: 800; letter-spacing: -0.02em; }
+.card {
+  border: var(--border); border-radius: var(--radius); background: var(--color-bg-card);
+  box-shadow: var(--shadow-card); padding: 24px; margin-bottom: 20px;
+}
+.sprint {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 18px 22px; border: var(--border); border-radius: var(--radius);
+  background: white; margin-bottom: 12px; text-decoration: none; color: inherit;
+}
+.sprint:hover { box-shadow: 6px 6px 0 0 var(--color-black); }
+.tag { font-size: 11px; padding: 2px 8px; border: 1px solid #151515; border-radius: 999px; }
+</style>
+</head>
+<body>
+<div class="page">
+  <h1>Hermes Lemon — HTMLSpec 01</h1>
+  <p style="font-size:18px;color:#6b6b6b">Foundational Lemon UI Design System • Wave 1</p>
+
+  <div class="card">
+    <h2 style="margin:0 0 16px 0">Sprint</h2>
+    <a href="sprint-01-lemon-ui-design-system.html" class="sprint">
+      <div>
+        <strong>SPRINT 01 — Lemon UI Design System</strong><br>
+        <span style="color:#6b6b6b">Tokens • 6 core components • Finjan mascot rules • Dashboard skeletons • DESIGN.md</span>
+      </div>
+      <span class="tag" style="background:#fdf1cf">Ready</span>
+    </a>
+  </div>
+
+  <div class="card">
+    <h3>Rejected Alternatives (Master)</h3>
+    <ul>
+      <li><strong>Polaris strict semantic tokens</strong> — rejected because PapaHTMLSpec already ships a proven pragmatic token set that matches PostHog Lemon visual output exactly. Switching would introduce unnecessary deviation risk.</li>
+      <li><strong>Separate mascot SVG sprite</strong> — rejected; emoji + CSS gradient approach keeps the spec 100% self-contained with zero external dependencies.</li>
+      <li><strong>More than 6 core components in Sprint 01</strong> — rejected to keep scope mechanical and verifiable.</li>
+    </ul>
+  </div>
+</div>
+</body>
+</html>
